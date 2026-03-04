@@ -1,0 +1,10 @@
+{
+  "name": "devraise-test-app",
+  "version": "1.0.0",
+  "description": "Demo app to test DevRaise AI extension on GitHub PRs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/tests.js"
+  }
+}
